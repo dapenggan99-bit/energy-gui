@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="10" alignment="TOP_LEFT" xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.energygui.HelloController">
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <Label text="Community Pool: 78.54% used"/>
+    <Label text="Grid Portion: 7.23%"/>
+
+    <Button text="Refresh"/>
+
+    <Label text="Start"/>
+    <TextField promptText="10.01.2025 14:00"/>
+
+    <Label text="End"/>
+    <TextField promptText="10.02.2025 14:00"/>
+
+    <Button text="Show Data"/>
+
+    <Label text="Community produced: 143.024 kWh"/>
+    <Label text="Community used: 130.101 kWh"/>
+    <Label text="Grid used: 14.75 kWh"/>
+</VBox>
